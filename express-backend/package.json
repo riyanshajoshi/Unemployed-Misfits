@@ -1,0 +1,1 @@
+{"name":"misfits-express-backend","private":true,"type":"module","scripts":{"start":"node server.js"},"dependencies":{"express":"^4.21.2","mongoose":"^8.9.0","dotenv":"^16.4.7"}}
